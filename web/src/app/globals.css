@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #0f172a;
+  --surface: #1e293b;
+  --accent-sky: #0ea5e9;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-heading {
+  font-family: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono-metrics {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
